@@ -1,0 +1,2 @@
+# academy-docs
+Training
