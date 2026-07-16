@@ -1,8 +1,12 @@
-﻿# Chapter 1 â€” Welcome to Cloud Engineering
+﻿# Chapter 1 — Welcome to Cloud Engineering
 
 ## Chapter Overview
 
-This chapter introduces **Welcome to Cloud Engineering** and explains how it supports the Cloud Engineer Academy consulting engagement for Acme Financial Services.
+Cloud engineering is not simply the process of launching servers in AWS.
+
+A Cloud Engineer designs, automates, secures, monitors, operates, and improves the infrastructure that supports business applications.
+
+This chapter introduces the Cloud Engineer Academy, the Acme Financial Services consulting scenario, and the professional engineering standards you will follow throughout the program.
 
 ---
 
@@ -10,55 +14,89 @@ This chapter introduces **Welcome to Cloud Engineering** and explains how it sup
 
 By the end of this chapter, you will be able to:
 
-- Explain the purpose of Welcome to Cloud Engineering.
-- Describe the business problem it solves.
-- Identify common implementation patterns.
-- Recognize common mistakes and operational risks.
-- Explain the topic during a technical interview.
+- Describe the responsibilities of a Cloud Engineer.
+- Explain the relationship between Cloud Engineering and DevOps.
+- Understand the consulting scenario used throughout the Academy.
+- Explain why each sprint produces a portfolio artifact.
+- Describe the Academy Definition of Done.
+- Identify the professional habits expected throughout the program.
 
 ---
 
 ## Business Scenario
 
-Acme Financial Services is continuing its AWS cloud transformation.
+You have joined Acme Cloud Consulting as a Junior Cloud Engineer.
 
-The Cloud Engineering team must understand and apply **Welcome to Cloud Engineering** to ensure the environment is secure, reliable, scalable, and maintainable.
+Your first client is Acme Financial Services, an organization beginning a large migration from an on-premises data center to AWS.
 
-### Business Requirement
+The company requires a secure, reliable, automated, and well-documented cloud platform.
 
-Document the specific requirement addressed by this chapter.
+Over the course of the Academy, you will help design, build, automate, operate, secure, and document this platform.
 
----
+You are not completing disconnected tutorials.
 
-## Why This Matters
-
-Explain why this concept matters to:
-
-- The business
-- Application teams
-- Security teams
-- Cloud operations
-- Customers
+You are participating in a simulated consulting engagement.
 
 ---
 
-## Core Concepts
+## What Does a Cloud Engineer Do?
 
-### Concept 1
+A Cloud Engineer may be responsible for:
 
-Add the first core concept here.
+- Designing AWS infrastructure.
+- Creating secure networks.
+- Managing IAM permissions.
+- Deploying compute and database services.
+- Writing Terraform code.
+- Building CI/CD pipelines.
+- Automating configuration with Ansible.
+- Containerizing applications with Docker.
+- Deploying workloads to Amazon EKS.
+- Creating monitoring dashboards and alerts.
+- Investigating production incidents.
+- Writing runbooks and technical documentation.
+- Reviewing cloud costs.
+- Communicating technical decisions to stakeholders.
 
-### Concept 2
-
-Add the second core concept here.
-
-### Concept 3
-
-Add the third core concept here.
+Cloud Engineers spend significant time operating and improving existing systems, not only creating new ones.
 
 ---
 
-## Architecture or Workflow
+## Cloud Engineer vs DevOps Engineer
+
+These roles often overlap.
+
+| Cloud Engineer | DevOps Engineer |
+|---|---|
+| Designs cloud infrastructure | Automates software delivery |
+| Focuses on AWS architecture | Focuses on CI/CD workflows |
+| Builds networks, IAM, compute, and storage | Builds pipelines, tests, and deployment automation |
+| Manages infrastructure reliability | Improves developer delivery processes |
+| Responds to infrastructure incidents | Responds to deployment and release incidents |
+
+Many employers combine these responsibilities into a single Cloud/DevOps Engineer role.
+
+This Academy prepares you for both.
+
+---
+
+## The Academy Engineering Lifecycle
+
+Every engagement follows the same lifecycle:
 
 ```text
-Add an architecture, process, or data-flow diagram here.
+Learn
+  ↓
+Build
+  ↓
+Automate
+  ↓
+Break
+  ↓
+Recover
+  ↓
+Operate
+  ↓
+Document
+  ↓
+Present
