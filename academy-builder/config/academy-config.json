@@ -1,0 +1,8 @@
+{
+    "academyName": "Cloud Engineer Academy",
+    "release": "1.0",
+    "author": "Abdul Barrie",
+    "defaultSprint": "secure-aws-foundation",
+    "defaultBranch": "main",
+    "defaultRegion": "us-east-1"
+  }
